@@ -1,3 +1,3 @@
 ﻿# Solana Perps & Prediction Alpha Lab V2
 
-Herramienta en FastAPI para gestionar riesgo/liquidacion en Perps, calcular Edge/EV/Kelly en mercados de prediccion y simular el pm-AMM y Commitment Vault de PREDICT en Solana.
+FastAPI web app for Solana perpetuals risk/liquidation sizing, prediction market EV and fractional Kelly bankroll estimation, and PREDICT pm-AMM and Commitment Vault simulation.
